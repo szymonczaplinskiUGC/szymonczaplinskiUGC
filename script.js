@@ -111,6 +111,23 @@
     bgVideos.forEach(function (v) { v.play().catch(function () {}); });
   }
 
+
+  /* ---------- kategorie filmików (podstrona UGC) ---------- */
+  var catBtns = document.querySelectorAll('.cat-btn');
+  if (catBtns.length) {
+    var scroller = document.querySelector('.scroller');
+    catBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var cat = btn.dataset.cat;
+        catBtns.forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
+        document.querySelectorAll('.scroller .phone[data-cat]').forEach(function (ph) {
+          ph.hidden = !(cat === 'all' || ph.dataset.cat === cat);
+        });
+        if (scroller) scroller.scrollLeft = 0;
+      });
+    });
+  }
+
   /* ---------- kopiowanie maila ---------- */
   document.querySelectorAll('.copy-btn').forEach(function (btn) {
     btn.addEventListener('click', function () {

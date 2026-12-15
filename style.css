@@ -259,3 +259,10 @@ footer .logo{color:rgba(237,235,224,.55)}
 }
 .creator-phones{max-width:760px}
 @media (min-width:861px) and (max-width:1100px){.nav-links{gap:.9rem}.nav-right{gap:.9rem}}
+/* kategorie filmików UGC */
+.cat-filter{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.8rem}
+.cat-btn{font:500 .7rem var(--body);letter-spacing:.12em;text-transform:uppercase;padding:.65rem 1rem;background:transparent;color:var(--muted);border:1px solid var(--line);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.cat-btn:hover{border-color:var(--accent);color:var(--ink)}
+.cat-btn[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.scroller .phone[hidden]{display:none}
+@media (max-width:860px){.cat-filter{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-1.5rem;padding-inline:1.5rem;-webkit-overflow-scrolling:touch}.cat-filter::-webkit-scrollbar{display:none}.cat-btn{flex-shrink:0;font-size:.64rem;padding:.6rem .85rem}}
